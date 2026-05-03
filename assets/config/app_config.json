@@ -1,0 +1,8 @@
+{
+  "appName": "Starter Kit",
+  "defaultLocale": "en",
+  "supportedLocales": ["en", "ar"],
+  "seedColor": "#C9996B",
+  "homeHeadline": "Ship faster with a reusable Flutter shell.",
+  "homeDescription": "Theme, RTL, font, persistence, and starter logic are already wired."
+}
